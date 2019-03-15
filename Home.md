@@ -8,3 +8,5 @@ The latest Windows Installer build 1.2.2 can be [downloaded from here](https://g
 
 Requires DotNet 4.5 on Windows. 
 
+Instructions on how to use [can be found here.](https://github.com/westminsterschoolit/ExamTimer14/wiki/Use)
+
